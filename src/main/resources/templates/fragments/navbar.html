@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<nav th:fragment="nav" class="navbar navbar-expand-lg navbar-dark" style="background:#1E4D78;">
+  <div class="container">
+    <a class="navbar-brand fw-bold" th:href="@{/}">
+      💉 <span th:text="#{app.titulo}">Sistema de Vacunación</span>
+    </a>
+    <div class="navbar-nav ms-auto">
+      <a class="nav-link text-white" th:href="@{/pacientes}" th:text="#{nav.pacientes}">Pacientes</a>
+      <a class="nav-link text-white" th:href="@{/vacunas}"   th:text="#{nav.vacunas}">Vacunas</a>
+      <a class="nav-link text-white-50" th:href="@{/?lang=es}">ES</a>
+      <a class="nav-link text-white-50" th:href="@{/?lang=en}">EN</a>
+    </div>
+  </div>
+</nav>
+</body>
+</html>

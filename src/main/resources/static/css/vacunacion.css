@@ -1,0 +1,18 @@
+/* ── Colores corporativos SENA ──────────────────── */
+:root {
+  --sena-verde: #39A900;
+  --sena-azul:  #1E4D78;
+}
+
+.btn-sena        { background-color: var(--sena-verde); color: #fff; border: none; }
+.btn-sena:hover  { background-color: #2d8700; color: #fff; }
+.bg-sena         { background-color: var(--sena-azul) !important; }
+.text-sena       { color: var(--sena-azul); font-weight: 700; }
+.table-sena th   { background-color: var(--sena-azul); color: #fff; }
+
+/* ── Tarjetas con sombra suave ──────────────────── */
+.card { border: none; border-radius: 12px; }
+.table { border-radius: 8px; overflow: hidden; }
+
+/* ── Navbar ─────────────────────────────────────── */
+.navbar { box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
